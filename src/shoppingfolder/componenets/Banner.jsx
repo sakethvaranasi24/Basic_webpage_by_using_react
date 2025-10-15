@@ -5,10 +5,6 @@ const Banner = () => {
     <div className='bannerSection'>
         <div className='bannerBox'>
             <img src="assets/GentsBanner.gif" alt="no image found"/>
-            <div className='ladies'>
-            <img src="assets/LadiesBanner.gif" alt="no image found"/>
-            </div>
-
          </div>
 
     </div>
